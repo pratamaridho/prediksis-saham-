@@ -7,7 +7,7 @@ Tahap persiapan data untuk memprediksi harga saham Bank Central Asia (`BBCA.JK`)
 | File | Fungsi |
 | --- | --- |
 | `Scrap_data_saham.ipynb` | Mengunduh harga harian BBCA.JK dengan `yfinance` (permintaan sampai 30 Okt 2025), merapikan kolom dan urutan tanggal |
-| `BBCA_cleaned.csv` | Hasil pembersihan: `Date, Close, High, Low, Open, Volume` (5.280 baris, mulai 8 Jun 2004) |
+| `BBCA_cleaned.csv` | Hasil pembersihan: `Date, Close, High, Low, Open, Volume` (5.280 baris, 8 Jun 2004 sampai 29 Okt 2025) |
 | `feature_engineering.ipynb` | Membuat fitur dari harga penutupan dan menggabungkannya dengan kolom harga lain |
 | `main_data.csv` | Dataset akhir fitur (5.231 baris) |
 
@@ -30,7 +30,7 @@ Jalankan `Scrap_data_saham.ipynb` untuk mengunduh ulang data, lalu `feature_engi
 
 ## Catatan data
 
-- Harga berupa angka desimal karena `yfinance` mengembalikan harga yang sudah disesuaikan (adjusted) untuk aksi korporasi, bukan harga transaksi mentah.
+- Harga lama berupa angka desimal karena `yfinance` mengembalikan harga yang sudah disesuaikan (adjusted) untuk aksi korporasi, bukan harga transaksi mentah.
 - Ada hari dengan `Volume` 0 dan harga yang sama dengan hari sebelumnya, perlu ditinjau sebelum dipakai untuk pelatihan.
 
 ## Langkah berikutnya
